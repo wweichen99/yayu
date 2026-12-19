@@ -1,0 +1,122 @@
+[
+ {
+  "id": "w20261219-0",
+  "l": 0,
+  "topic": "面试沟通",
+  "level": 0,
+  "q": "我可以举个例子吗？",
+  "a": "May I give an example?",
+  "tip": "接着用 For instance 引出具体经历。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-1",
+  "l": 0,
+  "topic": "面试沟通",
+  "level": 2,
+  "q": "我想先弄清楚这个岗位前三个月最重要的目标。",
+  "a": "I’d like to clarify the main priority for the first three months in this role.",
+  "tip": "试着把时间改成第一年。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-2",
+  "l": 0,
+  "topic": "数据分析",
+  "level": 3,
+  "q": "两条曲线一起变化，并不能说明其中一个因素导致了另一个。",
+  "a": "The fact that the two curves move together doesn’t establish causation.",
+  "tip": "试着再说一个可能同时影响两者的因素。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-3",
+  "l": 0,
+  "topic": "职场沟通",
+  "level": 1,
+  "q": "我们能先确认一下谁负责跟进吗？",
+  "a": "Can we confirm who will follow up?",
+  "tip": "再问一句什么时候跟进。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-4",
+  "l": 1,
+  "topic": "预约办事",
+  "level": 0,
+  "q": "我需要预约吗？",
+  "a": "Brauche ich einen Termin?",
+  "tip": "换成 einen Ausweis，询问是否需要证件。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-5",
+  "l": 1,
+  "topic": "租房生活",
+  "level": 1,
+  "q": "我想报修浴室的水龙头。",
+  "a": "Ich möchte einen defekten Wasserhahn im Bad melden.",
+  "tip": "melden 表示报告问题，放在句末。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-6",
+  "l": 1,
+  "topic": "公共交通",
+  "level": 2,
+  "q": "这班车如果晚点，我还赶得上下一班接驳车吗？",
+  "a": "Wenn dieser Zug Verspätung hat, erreiche ich dann noch meinen Anschluss?",
+  "tip": "注意从句末尾的 hat。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-7",
+  "l": 1,
+  "topic": "日常交流",
+  "level": 3,
+  "q": "如果能把地址再发给我一次，我会非常感激。",
+  "a": "Ich wäre Ihnen sehr dankbar, wenn Sie mir die Adresse noch einmal schicken könnten.",
+  "tip": "把 die Adresse 换成 die Bestätigung。",
+  "jy": ""
+ },
+ {
+  "id": "w20261219-8",
+  "l": 2,
+  "topic": "日常交流",
+  "level": 0,
+  "q": "别着急呀。",
+  "a": "唔使急呀。",
+  "tip": "唔使是不用。",
+  "jy": "m4 sai2 gap1 aa3"
+ },
+ {
+  "id": "w20261219-9",
+  "l": 2,
+  "topic": "一起吃饭",
+  "level": 1,
+  "q": "给我留一点吧。",
+  "a": "留返啲畀我啦。",
+  "tip": "畀我表示给我。",
+  "jy": "lau4 faan1 di1 bei2 ngo5 laa1"
+ },
+ {
+  "id": "w20261219-10",
+  "l": 2,
+  "topic": "约时间",
+  "level": 2,
+  "q": "你出门的时候告诉我一声。",
+  "a": "你出門口嗰陣話我知呀。",
+  "tip": "嗰陣是那个时候。",
+  "jy": "nei5 ceot1 mun4 hau2 go2 zan6 waa6 ngo5 zi1 aa3"
+ },
+ {
+  "id": "w20261219-11",
+  "l": 2,
+  "topic": "交通出行",
+  "level": 3,
+  "q": "如果你先到，就在门口等我吧。",
+  "a": "如果你早過我到，就喺門口等我啦。",
+  "tip": "早過我表示比我早。",
+  "jy": "jyu4 gwo2 nei5 zou2 gwo3 ngo5 dou3 zau6 hai2 mun4 hau2 dang2 ngo5 laa1"
+ }
+]
