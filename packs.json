@@ -118,5 +118,125 @@
   "a": "如果你早過我到，就喺門口等我啦。",
   "tip": "早過我表示比我早。",
   "jy": "jyu4 gwo2 nei5 zou2 gwo3 ngo5 dou3 zau6 hai2 mun4 hau2 dang2 ngo5 laa1"
+ },
+ {
+  "id": "w20261221-0",
+  "l": 0,
+  "topic": "面试沟通",
+  "level": 0,
+  "q": "我负责了整个上线过程。",
+  "a": "I led the rollout from start to finish.",
+  "tip": "用 from start to finish 强调全程参与，再补充一项具体职责。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-1",
+  "l": 0,
+  "topic": "职场沟通",
+  "level": 1,
+  "q": "我们能先在一个团队试点，再全面推广吗？",
+  "a": "Could we pilot this with one team before rolling it out more broadly?",
+  "tip": "pilot 作动词表示试行。把 one team 换成 a small group of users。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-2",
+  "l": 0,
+  "topic": "项目介绍",
+  "level": 2,
+  "q": "试点暴露出一个瓶颈，所以我们简化了两个团队之间的交接流程。",
+  "a": "The pilot revealed a bottleneck, so we streamlined the handoff between the two teams.",
+  "tip": "用 streamline 描述简化流程，再说说省去了哪一步。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-3",
+  "l": 0,
+  "topic": "数据分析",
+  "level": 3,
+  "q": "为了判断处理时间的缩短是否只是因为工单变简单了，我按难度对比了上线前后的处理时间。",
+  "a": "To see whether handling times fell simply because tickets got easier, I compared handling times before and after the rollout within each difficulty level.",
+  "tip": "within each difficulty level 表示在同一难度内比较。试着改为按工单类型比较。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-4",
+  "l": 1,
+  "topic": "日常交流",
+  "level": 0,
+  "q": "邮局在哪儿？",
+  "a": "Wo ist die Post?",
+  "tip": "把 die Post 换成 die Bank，问银行在哪儿。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-5",
+  "l": 1,
+  "topic": "日常交流",
+  "level": 1,
+  "q": "我想寄这封挂号信。",
+  "a": "Ich möchte diesen Brief per Einschreiben schicken.",
+  "tip": "per Einschreiben 表示用挂号方式寄出。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-6",
+  "l": 1,
+  "topic": "预约办事",
+  "level": 2,
+  "q": "请问，我得在哪儿填寄件人的地址？",
+  "a": "Können Sie mir sagen, wo ich die Absenderadresse eintragen muss?",
+  "tip": "直接问是 Wo muss ich … eintragen? 间接问句中 muss 放在最后。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-7",
+  "l": 1,
+  "topic": "日常交流",
+  "level": 3,
+  "q": "如果寄件凭证上没有快递单号，您能帮我把单号写下来吗？",
+  "a": "Falls die Sendungsnummer nicht auf dem Beleg steht, könnten Sie sie mir bitte aufschreiben?",
+  "tip": "Sie 指对方，后面的 sie 指 die Sendungsnummer。",
+  "jy": ""
+ },
+ {
+  "id": "w20261221-8",
+  "l": 2,
+  "topic": "日常交流",
+  "level": 0,
+  "q": "下雨了。",
+  "a": "落雨喇。",
+  "tip": "喇表示情况有了变化。",
+  "jy": "lok6 jyu5 laa3"
+ },
+ {
+  "id": "w20261221-9",
+  "l": 2,
+  "topic": "日常交流",
+  "level": 1,
+  "q": "你带伞了吗？",
+  "a": "你有冇帶遮呀？",
+  "tip": "遮是雨伞。把遮换成锁匙，问有没有带钥匙。",
+  "jy": "nei5 jau5 mou5 daai3 ze1 aa3"
+ },
+ {
+  "id": "w20261221-10",
+  "l": 2,
+  "topic": "交通出行",
+  "level": 2,
+  "q": "我们进去躲一会儿雨吧。",
+  "a": "我哋入去避吓雨啦。",
+  "tip": "吓放在动词后，表示做一会儿。",
+  "jy": "ngo5 dei6 jap6 heoi3 bei6 haa5 jyu5 laa1"
+ },
+ {
+  "id": "w20261221-11",
+  "l": 2,
+  "topic": "约时间",
+  "level": 3,
+  "q": "等雨小一点，我们再走过去吧。",
+  "a": "等雨細啲，我哋先行過去啦。",
+  "tip": "用「等……先……」表达等条件合适了再行动。",
+  "jy": "dang2 jyu5 sai3 di1 ngo5 dei6 sin1 haang4 gwo3 heoi3 laa1"
  }
 ]
